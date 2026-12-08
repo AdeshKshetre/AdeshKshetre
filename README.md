@@ -1,32 +1,37 @@
-<div align="center">
-Hi, I'm Adesh Kshetre 👋
-  
-Data Analyst | Analytics Engineer  | Healthcare Data & Analytics 
-  · Dublin, Ireland
+# 🌸 Hey there, I'm so glad you're here!
 
-I turn messy data into reliable, decision-ready insights using SQL, Python, and BI dashboards.
+Welcome to my little corner of GitHub!
 
+I'm passionate about growing in my career, picking up new tech skills, and making work life a little less overwhelming (and a lot more fun). Here, you'll find:
 
-</div>
-👤 About Me
+* 🛠️ Projects I'm building or contributing to
+* 📚 Things I've learned while juggling work, deadlines, and debugging
+* 🌱 Bits of inspiration for anyone trying to survive—and thrive—in the corporate jungle
 
-📊 4 years in US healthcare data operations at MRO FIGmd, working with EHR and claims data end to end
+Whether you're here to find useful code, get inspired, or just see how someone else is figuring it all out—you're in the right place! 🫶
 
-🏥 Hands-on with HEDIS quality measures and ICD / CPT / SNOMED coding standards
+Let's connect, learn, and grow together—one repo at a time.
 
-☁️ Build and query data pipelines on GCP / BigQuery; ship dashboards in Tableau and Power BI
+**You bring the snacks, I'll bring the code** 🍪💻
 
-🎓 MSc Computing (Data Analytics), Dublin City University (2026)
+---
 
-🧬 Research on graph neural networks over AlphaFold protein structures for variant pathogenicity prediction
+## 🌐 Socials
 
-🌍 Open to data analyst roles across Europe
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
 
-🌐 Socials
+---
 
-LinkedIn Email
+## 💻 Tech Stack
 
-💻 Tech Stack
-
-Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image Show Image
-</div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MS SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
