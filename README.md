@@ -6,10 +6,10 @@ Data Analyst | Analytics Engineer  | Healthcare Data & Analytics
 
 I turn messy data into reliable, decision-ready insights using SQL, Python, and BI dashboards.
 
-LinkedIn Email Portfolio
 
 </div>
 👤 About Me
+
 📊 4 years in US healthcare data operations at MRO FIGmd, working with EHR and claims data end to end
 
 🏥 Hands-on with HEDIS quality measures and ICD / CPT / SNOMED coding standards
