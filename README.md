@@ -1,8 +1,10 @@
 <div align="center">
 Hi, I'm Adesh Kshetre 👋
-Data Analyst · Healthcare Data & Analytics · Dublin, Ireland
+  
+Data Analyst | Analytics | Healthcare Data & Analytics | Analytics Engineer 
+  · Dublin, Ireland
 
-I turn messy data into reliable, decision-ready insights using SQL, Python, BigQuery and BI dashboards.
+I turn messy data into reliable, decision-ready insights using SQL, Python, and BI dashboards.
 
 LinkedIn Email Portfolio
 
