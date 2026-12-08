@@ -1,25 +1,19 @@
-# 🌸 Hey there, I'm so glad you're here!
+# 👋 Hey there, I'm so glad you're here!
 
-Welcome to my little corner of GitHub!
+📊 Data Analyst | Analytics Engineer | SQL | Python | Power BI | Healthcare Analytics
 
-I'm passionate about growing in my career, picking up new tech skills, and making work life a little less overwhelming (and a lot more fun). Here, you'll find:
+I'm a Data Analyst with 4+ years of professional experience in healthcare data analytics and operations, specialising in data quality, healthcare reporting, and clinical data analysis.
 
-* 🛠️ Projects I'm building or contributing to
-* 📚 Things I've learned while juggling work, deadlines, and debugging
-* 🌱 Bits of inspiration for anyone trying to survive—and thrive—in the corporate jungle
+I recently completed my MSc in Computing (Data Analytics) at Dublin City University, Ireland.
 
-Whether you're here to find useful code, get inspired, or just see how someone else is figuring it all out—you're in the right place! 🫶
-
-Let's connect, learn, and grow together—one repo at a time.
-
-**You bring the snacks, I'll bring the code** 🍪💻
+I enjoy transforming complex datasets into meaningful insights, building interactive dashboards, and helping businesses make informed, data-driven decisions.
 
 ---
 
 ## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/aadesh-kshetre-7baa4b21a/))
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adesh.kshetre2000@gmail.com)
 
 ---
 
