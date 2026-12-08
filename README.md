@@ -12,7 +12,7 @@ I enjoy transforming complex datasets into meaningful insights, building interac
 
 ## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/aadesh-kshetre-7baa4b21a/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([[https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/aadesh-kshetre-7baa4b21a/)](https://www.linkedin.com/in/aadesh-kshetre-7baa4b21a/))
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adesh.kshetre2000@gmail.com)
 
 ---
