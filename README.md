@@ -1,6 +1,7 @@
 # 👋 Hey there, I'm so glad you're here!
 
-📊 Data Analyst | Analytics Engineer | SQL | Python | Power BI | Healthcare Analytics
+📊 Data Analyst | Analytics Engineer | Healthcare Analytics
+ SQL | Python | Power BI 
 
 I'm a Data Analyst with 4+ years of professional experience in healthcare data analytics and operations, specialising in data quality, healthcare reporting, and clinical data analysis.
 
